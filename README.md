@@ -15,7 +15,7 @@
 - [三条使用路径](#三条使用路径)
 - [内容地图](#内容地图)
 - [七条核心洞见](#七条核心洞见)
-- [文明六库](#文明六库)
+- [文明八库](#文明八库)
 - [参与贡献与许可](#参与贡献与许可)
 
 ## 30 秒版本
@@ -70,7 +70,7 @@
 6. **小善不能替代结构。** 扶门是文明，最低工资、公共服务、法治也是。
 7. **先对自己善。** 一个长期苛待自己的人，很难持续善待别人。
 
-## 文明六库
+## 文明八库
 
 | # | 仓库 | 主题 | 一句话 |
 | --- | --- | --- | --- |
@@ -78,8 +78,10 @@
 | 2 | [勿以恶小而为之](https://github.com/VHomer/no-small-evil) | 底线伦理 | 阻止微小之恶的复利 |
 | 3 | [开卷有益](https://github.com/VHomer/read-great-books) | 阅读学习 | 一张世界阅读地图 |
 | 4 | [AGI](https://github.com/VHomer/AGI) | 未来智能 | 理解通用人工智能 |
-| 5 | [人类伟大的工程](https://github.com/VHomer/great-engineering) | 物质文明 | 文明如何建造世界 |
-| 6 | [人类伟大的艺术](https://github.com/VHomer/great-art) | 精神文明 | 人类如何看见美 |
+| 5 | [人类伟大的科学发现](https://github.com/VHomer/great-science) | 知识边界 | 人类如何读懂世界 |
+| 6 | [人类伟大的工程](https://github.com/VHomer/great-engineering) | 物质文明 | 文明如何建造世界 |
+| 7 | [自然界的奇迹](https://github.com/VHomer/great-nature) | 生命与地球 | 演化如何创造奇观 |
+| 8 | [人类伟大的艺术](https://github.com/VHomer/great-art) | 精神文明 | 人类如何看见美 |
 
 ## 参与贡献与许可
 
